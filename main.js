@@ -57,7 +57,7 @@ spinBtn.addEventListener('click', () => {
 function updateWhatsAppLink() {
     const whatsappLink = document.getElementById('whatsapp-link');
     // UPDATED PHONE NUMBER HERE
-    const myNumber = "212783280040"; 
+    const myNumber = "+13215054515"; 
     
     const message = `مرحباً فريق Win big Dreams، لقد شاركت في مسابقة الحلم وحلمي هو (${selectedDream}).
 الاسم: ${userName}
